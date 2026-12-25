@@ -1,0 +1,8 @@
+name: tmp-test-30364
+on: push
+jobs:
+  hi:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hi
+        run: echo hi
